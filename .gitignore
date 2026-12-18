@@ -1,0 +1,25 @@
+# Ambientes virtuais Python
+venv/
+.venv/
+env/
+
+# Cache do Python
+__pycache__/
+*.py[cod]
+*$py.class
+
+# Segredos e variáveis de ambiente
+.env
+
+# Bancos de dados e exportações com dados reais (NUNCA versionar)
+*.db
+*.db-wal
+*.db-shm
+*.csv
+*.xlsx
+*.json
+
+# Logs e arquivos de sistema
+*.log
+.DS_Store
+Thumbs.db
